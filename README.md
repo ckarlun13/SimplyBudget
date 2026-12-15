@@ -14,4 +14,4 @@ Open index.html in a browser. Set a budget and add expenses. No installation or 
 - CarissaK.ProjectDocumentation.pdf: project overview and implementation notes
 
 ## Live demo
-After publishing with GitHub Pages, add the live website URL here.
+https://ckarlun13.github.io/SimplyBudget/
